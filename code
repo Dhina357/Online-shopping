@@ -166,7 +166,23 @@ int main()
 					default:
 						printf("\nInvalid choice");
 					}
-
+printf("\nPayment Type \n 1: UPI \n2: Cash");
+				int pay;
+				scanf("%d",&pay);
+				switch(pay){
+				    case 1:int pay_confirm;
+        printf("\n\nPlease scan the QR code to complete your payment.");
+        printf("\nPress 1 after completing the transaction: ");
+        scanf("%d", &pay_confirm);
+        
+        if(pay_confirm == 1) {
+            printf("\nPayment successful! Thank you for paying the exact bill amount.");
+        } else {
+            printf("\nPayment failed or cancelled by user.");
+        }
+    };break:
+				    case 2:printf("Payment complete! Exact bill amount received.")
+				}
 					break;
 				default:
 					printf("\nInvalid choice");
